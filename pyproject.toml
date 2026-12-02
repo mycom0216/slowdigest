@@ -1,0 +1,12 @@
+[project]
+name = "slowdigest"
+version = "0.1.0"
+description = "SlowDigest - MySQL/PostgreSQL 슬로우쿼리 로그 집계기"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+slowdigest = "slowdigest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

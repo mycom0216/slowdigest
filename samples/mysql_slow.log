@@ -1,0 +1,953 @@
+/usr/sbin/mysqld, Version: 8.0.35 (synthetic). started with:
+Tcp port: 3306  Unix socket: /var/run/mysqld/mysqld.sock
+Time                 Id Command    Argument
+# Time: 2026-12-01T10:00:11.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 100
+# Query_time: 4.318782  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2948373
+SET timestamp=1796119211;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-13';
+# Time: 2026-12-01T10:00:19.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 101
+# Query_time: 4.283504  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2343064
+SET timestamp=1796119219;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-20';
+# Time: 2026-12-01T10:00:23.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 102
+# Query_time: 1.573564  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 336290
+SET timestamp=1796119223;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 18998 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:00:41.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 103
+# Query_time: 1.382327  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796119241;
+INSERT INTO audit_log (user_id, action, payload) VALUES (3583, 'reset_password', 'it''s ok');
+# Time: 2026-12-01T10:01:01.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 104
+# Query_time: 2.875306  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 71789
+SET timestamp=1796119261;
+SELECT * FROM orders WHERE customer_id = 18975 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:01:08.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 105
+# Query_time: 4.580409  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1514048
+SET timestamp=1796119268;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-02';
+# Time: 2026-12-01T10:01:17.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 106
+# Query_time: 8.807009  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 658836
+SET timestamp=1796119277;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%lee%';
+# Time: 2026-12-01T10:01:28.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 107
+# Query_time: 2.044413  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 97339
+SET timestamp=1796119288;
+SELECT * FROM orders WHERE customer_id = 13610 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:01:37.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 108
+# Query_time: 2.868907  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 328335
+SET timestamp=1796119297;
+SELECT * FROM orders WHERE customer_id = 9153 AND status = 'PENDING';
+# Time: 2026-12-01T10:01:46.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 109
+# Query_time: 6.904627  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1732944
+SET timestamp=1796119306;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-09';
+# Time: 2026-12-01T10:01:50.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 110
+# Query_time: 6.128299  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 891784
+SET timestamp=1796119310;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%kim%';
+# Time: 2026-12-01T10:02:02.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 111
+# Query_time: 5.101625  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 587911
+SET timestamp=1796119322;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%jung%';
+# Time: 2026-12-01T10:02:06.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 112
+# Query_time: 4.099439  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 136702
+SET timestamp=1796119326;
+SELECT * FROM orders WHERE customer_id = 14933 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:02:26.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 113
+# Query_time: 1.030708  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796119346;
+INSERT INTO audit_log (user_id, action, payload) VALUES (1708, 'logout', 'it''s ok');
+# Time: 2026-12-01T10:02:28.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 114
+# Query_time: 1.389353  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 348824
+SET timestamp=1796119348;
+SELECT * FROM orders WHERE customer_id = 47664 AND status = 'PAID';
+# Time: 2026-12-01T10:02:29.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 115
+# Query_time: 6.060363  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2892480
+SET timestamp=1796119349;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-04';
+# Time: 2026-12-01T10:02:33.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 116
+# Query_time: 1.288131  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796119353;
+INSERT INTO audit_log (user_id, action, payload) VALUES (1433, 'update_profile', 'done');
+# Time: 2026-12-01T10:02:51.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 117
+# Query_time: 1.713086  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 344642
+SET timestamp=1796119371;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 42782 AND status = 'PENDING';
+# Time: 2026-12-01T10:02:56.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 118
+# Query_time: 1.498049  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 18231
+SET timestamp=1796119376;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (7218, 4742, 3890);
+# Time: 2026-12-01T10:03:12.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 119
+# Query_time: 7.535697  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2568730
+SET timestamp=1796119392;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-22';
+# Time: 2026-12-01T10:03:17.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 120
+# Query_time: 1.102262  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796119397;
+INSERT INTO audit_log (user_id, action, payload) VALUES (2279, 'update_profile', 'done');
+# Time: 2026-12-01T10:03:21.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 121
+# Query_time: 2.165669  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 256279
+SET timestamp=1796119401;
+SELECT * FROM orders WHERE customer_id = 17536 AND status = 'PAID';
+# Time: 2026-12-01T10:03:27.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 122
+# Query_time: 2.365394  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 372940
+SET timestamp=1796119407;
+SELECT * FROM orders WHERE customer_id = 34558 AND status = 'PAID';
+# Time: 2026-12-01T10:03:33.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 123
+# Query_time: 1.161838  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796119413;
+INSERT INTO audit_log (user_id, action, payload) VALUES (3433, 'logout', 'done');
+# Time: 2026-12-01T10:03:50.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 124
+# Query_time: 3.855860  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 273043
+SET timestamp=1796119430;
+SELECT * FROM orders WHERE customer_id = 21506 AND status = 'PAID';
+# Time: 2026-12-01T10:03:57.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 125
+# Query_time: 1.683234  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 272501
+SET timestamp=1796119437;
+SELECT * FROM orders WHERE customer_id = 25237 AND status = 'PENDING';
+# Time: 2026-12-01T10:04:06.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 126
+# Query_time: 1.187184  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 12336
+SET timestamp=1796119446;
+UPDATE inventory SET stock = stock - 1 WHERE sku IN (2415, 8071, 4181, 5162);
+# Time: 2026-12-01T10:04:13.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 127
+# Query_time: 2.550095  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 273312
+SET timestamp=1796119453;
+SELECT * FROM orders WHERE customer_id = 30908 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:04:26.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 128
+# Query_time: 6.337551  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 542291
+SET timestamp=1796119466;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%lee%';
+# Time: 2026-12-01T10:04:37.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 129
+# Query_time: 2.585013  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 303531
+SET timestamp=1796119477;
+SELECT * FROM orders WHERE customer_id = 13358 AND status = 'PAID';
+# Time: 2026-12-01T10:04:53.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 130
+# Query_time: 1.238632  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 119554
+SET timestamp=1796119493;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 10984 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:05:11.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 131
+# Query_time: 1.963645  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 17525
+SET timestamp=1796119511;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (4918, 3983, 6287, 5903, 5558, 4309);
+# Time: 2026-12-01T10:05:31.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 132
+# Query_time: 8.114490  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 821656
+SET timestamp=1796119531;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%lee%';
+# Time: 2026-12-01T10:05:48.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 133
+# Query_time: 5.708480  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 868981
+SET timestamp=1796119548;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%park%';
+# Time: 2026-12-01T10:05:57.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 134
+# Query_time: 3.296532  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 308163
+SET timestamp=1796119557;
+SELECT * FROM orders WHERE customer_id = 2266 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:06:17.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 135
+# Query_time: 5.378939  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2155124
+SET timestamp=1796119577;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-08';
+# Time: 2026-12-01T10:06:26.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 136
+# Query_time: 7.099710  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 892295
+SET timestamp=1796119586;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%lee%';
+# Time: 2026-12-01T10:06:43.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 137
+# Query_time: 8.403382  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 630229
+SET timestamp=1796119603;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%kim%';
+# Time: 2026-12-01T10:06:49.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 138
+# Query_time: 1.235192  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 10666
+SET timestamp=1796119609;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (3538, 9153, 1778);
+# Time: 2026-12-01T10:06:53.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 139
+# Query_time: 11.485386  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 508402
+SET timestamp=1796119613;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%kim%';
+# Time: 2026-12-01T10:07:09.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 140
+# Query_time: 2.091487  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 100192
+SET timestamp=1796119629;
+SELECT * FROM orders WHERE customer_id = 14640 AND status = 'PENDING';
+# Time: 2026-12-01T10:07:29.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 141
+# Query_time: 3.108669  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 295308
+SET timestamp=1796119649;
+SELECT * FROM orders WHERE customer_id = 10637 AND status = 'PAID';
+# Time: 2026-12-01T10:07:31.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 142
+# Query_time: 6.582889  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1970382
+SET timestamp=1796119651;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-21';
+# Time: 2026-12-01T10:07:45.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 143
+# Query_time: 3.272175  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 89582
+SET timestamp=1796119665;
+SELECT * FROM orders WHERE customer_id = 49901 AND status = 'PAID';
+# Time: 2026-12-01T10:08:04.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 144
+# Query_time: 11.364187  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 697453
+SET timestamp=1796119684;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%choi%';
+# Time: 2026-12-01T10:08:19.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 145
+# Query_time: 1.214824  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 7086
+SET timestamp=1796119699;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (4532, 7793, 6223, 5095);
+# Time: 2026-12-01T10:08:24.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 146
+# Query_time: 9.226169  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 706702
+SET timestamp=1796119704;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%choi%';
+# Time: 2026-12-01T10:08:39.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 147
+# Query_time: 7.497190  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 561483
+SET timestamp=1796119719;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%park%';
+# Time: 2026-12-01T10:08:57.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 148
+# Query_time: 2.051643  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 398150
+SET timestamp=1796119737;
+SELECT * FROM orders WHERE customer_id = 24890 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:08:59.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 149
+# Query_time: 3.095663  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 189421
+SET timestamp=1796119739;
+SELECT * FROM orders WHERE customer_id = 13955 AND status = 'PAID';
+# Time: 2026-12-01T10:09:03.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 150
+# Query_time: 1.394293  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 13804
+SET timestamp=1796119743;
+UPDATE inventory SET stock = stock - 3 WHERE sku IN (3329, 3986);
+# Time: 2026-12-01T10:09:14.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 151
+# Query_time: 3.045433  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 65490
+SET timestamp=1796119754;
+SELECT * FROM orders WHERE customer_id = 40607 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:09:22.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 152
+# Query_time: 2.013063  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 154623
+SET timestamp=1796119762;
+SELECT * FROM orders WHERE customer_id = 34709 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:09:27.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 153
+# Query_time: 3.395265  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 281990
+SET timestamp=1796119767;
+SELECT * FROM orders WHERE customer_id = 10569 AND status = 'PENDING';
+# Time: 2026-12-01T10:09:42.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 154
+# Query_time: 1.739600  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 111475
+SET timestamp=1796119782;
+SELECT * FROM orders WHERE customer_id = 6064 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:10:01.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 155
+# Query_time: 1.747296  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 373382
+SET timestamp=1796119801;
+SELECT * FROM orders WHERE customer_id = 12729 AND status = 'PENDING';
+# Time: 2026-12-01T10:10:13.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 156
+# Query_time: 2.030458  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 172826
+SET timestamp=1796119813;
+SELECT * FROM orders WHERE customer_id = 2896 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:10:29.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 157
+# Query_time: 3.078213  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1777527
+SET timestamp=1796119829;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-07';
+# Time: 2026-12-01T10:10:45.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 158
+# Query_time: 4.275837  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2174639
+SET timestamp=1796119845;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-16';
+# Time: 2026-12-01T10:11:03.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 159
+# Query_time: 2.443928  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 141241
+SET timestamp=1796119863;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 44088 AND status = 'PENDING';
+# Time: 2026-12-01T10:11:12.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 160
+# Query_time: 2.920054  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 389455
+SET timestamp=1796119872;
+SELECT * FROM orders WHERE customer_id = 36729 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:11:13.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 161
+# Query_time: 4.375659  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 112137
+SET timestamp=1796119873;
+SELECT * FROM orders WHERE customer_id = 6919 AND status = 'PAID';
+# Time: 2026-12-01T10:11:27.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 162
+# Query_time: 1.910972  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 12290
+SET timestamp=1796119887;
+UPDATE inventory SET stock = stock - 3 WHERE sku IN (3918, 8359, 5180, 3400, 5454);
+# Time: 2026-12-01T10:11:38.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 163
+# Query_time: 1.890721  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 11677
+SET timestamp=1796119898;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (7368, 6276, 3025, 6944, 2081, 8518);
+# Time: 2026-12-01T10:11:53.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 164
+# Query_time: 3.726113  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 242704
+SET timestamp=1796119913;
+SELECT * FROM orders WHERE customer_id = 32820 AND status = 'PAID';
+# Time: 2026-12-01T10:12:09.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 165
+# Query_time: 8.928513  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 690491
+SET timestamp=1796119929;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%kim%';
+# Time: 2026-12-01T10:12:20.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 166
+# Query_time: 1.326710  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 12631
+SET timestamp=1796119940;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (6043, 3841, 3362, 4455, 5701);
+# Time: 2026-12-01T10:12:39.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 167
+# Query_time: 3.776583  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2927402
+SET timestamp=1796119959;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-08';
+# Time: 2026-12-01T10:12:50.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 168
+# Query_time: 1.337813  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 375490
+SET timestamp=1796119970;
+SELECT * FROM orders WHERE customer_id = 40228 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:13:07.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 169
+# Query_time: 2.999606  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 133977
+SET timestamp=1796119987;
+SELECT * FROM orders WHERE customer_id = 7249 AND status = 'PAID';
+# Time: 2026-12-01T10:13:11.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 170
+# Query_time: 1.406211  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 113862
+SET timestamp=1796119991;
+SELECT * FROM orders WHERE customer_id = 5633 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:13:12.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 171
+# Query_time: 5.722297  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2222802
+SET timestamp=1796119992;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-23';
+# Time: 2026-12-01T10:13:16.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 172
+# Query_time: 5.702611  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2683117
+SET timestamp=1796119996;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-16';
+# Time: 2026-12-01T10:13:30.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 173
+# Query_time: 3.187784  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 72276
+SET timestamp=1796120010;
+SELECT * FROM orders WHERE customer_id = 35872 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:13:35.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 174
+# Query_time: 7.507586  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1610645
+SET timestamp=1796120015;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-08';
+# Time: 2026-12-01T10:13:48.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 175
+# Query_time: 2.968509  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 112783
+SET timestamp=1796120028;
+SELECT * FROM orders WHERE customer_id = 44871 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:13:52.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 176
+# Query_time: 3.647245  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 242498
+SET timestamp=1796120032;
+SELECT * FROM orders WHERE customer_id = 17936 AND status = 'PAID';
+# Time: 2026-12-01T10:14:12.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 177
+# Query_time: 3.328802  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2750775
+SET timestamp=1796120052;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-15';
+# Time: 2026-12-01T10:14:22.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 178
+# Query_time: 1.308023  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 14561
+SET timestamp=1796120062;
+UPDATE inventory SET stock = stock - 4 WHERE sku IN (9030, 1825, 1080, 7138);
+# Time: 2026-12-01T10:14:42.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 179
+# Query_time: 1.418416  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 371294
+SET timestamp=1796120082;
+SELECT * FROM orders WHERE customer_id = 27071 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:14:46.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 180
+# Query_time: 7.358118  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 615477
+SET timestamp=1796120086;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%park%';
+# Time: 2026-12-01T10:14:58.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 181
+# Query_time: 8.350536  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2867553
+SET timestamp=1796120098;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-28';
+# Time: 2026-12-01T10:15:18.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 182
+# Query_time: 4.023818  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 194956
+SET timestamp=1796120118;
+SELECT * FROM orders WHERE customer_id = 5157 AND status = 'PAID';
+# Time: 2026-12-01T10:15:26.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 183
+# Query_time: 3.574892  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 379655
+SET timestamp=1796120126;
+SELECT * FROM orders WHERE customer_id = 35326 AND status = 'PAID';
+# Time: 2026-12-01T10:15:45.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 184
+# Query_time: 2.287347  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 249793
+SET timestamp=1796120145;
+SELECT * FROM orders WHERE customer_id = 20223 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:15:51.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 185
+# Query_time: 5.489017  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1050024
+SET timestamp=1796120151;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-15';
+# Time: 2026-12-01T10:16:04.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 186
+# Query_time: 1.281402  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 170334
+SET timestamp=1796120164;
+SELECT * FROM orders WHERE customer_id = 28797 AND status = 'PENDING';
+# Time: 2026-12-01T10:16:14.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 187
+# Query_time: 3.217278  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 273834
+SET timestamp=1796120174;
+SELECT * FROM orders WHERE customer_id = 23019 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:16:34.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 188
+# Query_time: 1.723181  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1923
+SET timestamp=1796120194;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (2444, 1818, 5754);
+# Time: 2026-12-01T10:16:50.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 189
+# Query_time: 1.792630  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1672
+SET timestamp=1796120210;
+UPDATE inventory SET stock = stock - 2 WHERE sku IN (1443, 9548);
+# Time: 2026-12-01T10:16:57.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 190
+# Query_time: 8.039741  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2370281
+SET timestamp=1796120217;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-04';
+# Time: 2026-12-01T10:17:00.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 191
+# Query_time: 1.392763  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796120220;
+INSERT INTO audit_log (user_id, action, payload) VALUES (719, 'update_profile', 'done');
+# Time: 2026-12-01T10:17:04.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 192
+# Query_time: 8.609204  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2221383
+SET timestamp=1796120224;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-19';
+# Time: 2026-12-01T10:17:12.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 193
+# Query_time: 11.867183  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 552520
+SET timestamp=1796120232;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%lee%';
+# Time: 2026-12-01T10:17:15.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 194
+# Query_time: 1.244149  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 319089
+SET timestamp=1796120235;
+SELECT * FROM orders WHERE customer_id = 31743 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:17:22.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 195
+# Query_time: 2.738136  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 146222
+SET timestamp=1796120242;
+SELECT * FROM orders WHERE customer_id = 25921 AND status = 'PENDING';
+# Time: 2026-12-01T10:17:27.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 196
+# Query_time: 2.224570  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 244609
+SET timestamp=1796120247;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 4386 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:17:39.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 197
+# Query_time: 1.585522  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 62501
+SET timestamp=1796120259;
+SELECT * FROM orders WHERE customer_id = 35157 AND status = 'PENDING';
+# Time: 2026-12-01T10:17:55.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 198
+# Query_time: 1.281689  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 7271
+SET timestamp=1796120275;
+UPDATE inventory SET stock = stock - 3 WHERE sku IN (4213, 6139, 4511, 2752, 9103);
+# Time: 2026-12-01T10:17:56.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 199
+# Query_time: 4.080953  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1145662
+SET timestamp=1796120276;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-02';
+# Time: 2026-12-01T10:18:02.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 200
+# Query_time: 2.669856  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 258480
+SET timestamp=1796120282;
+SELECT * FROM orders WHERE customer_id = 6740 AND status = 'PENDING';
+# Time: 2026-12-01T10:18:08.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 201
+# Query_time: 2.369981  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 366381
+SET timestamp=1796120288;
+SELECT * FROM orders WHERE customer_id = 17596 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:18:09.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 202
+# Query_time: 2.638937  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 70892
+SET timestamp=1796120289;
+SELECT * FROM orders WHERE customer_id = 4016 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:18:28.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 203
+# Query_time: 2.082877  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 187258
+SET timestamp=1796120308;
+SELECT * FROM orders WHERE customer_id = 34206 AND status = 'PENDING';
+# Time: 2026-12-01T10:18:47.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 204
+# Query_time: 1.013400  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 14562
+SET timestamp=1796120327;
+UPDATE inventory SET stock = stock - 3 WHERE sku IN (9428, 5633, 7673, 5032, 9016);
+# Time: 2026-12-01T10:18:50.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 205
+# Query_time: 1.684254  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 10756
+SET timestamp=1796120330;
+UPDATE inventory SET stock = stock - 3 WHERE sku IN (5483, 4856);
+# Time: 2026-12-01T10:19:04.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 206
+# Query_time: 1.849790  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 365186
+SET timestamp=1796120344;
+SELECT * FROM orders WHERE customer_id = 40057 AND status = 'PAID';
+# Time: 2026-12-01T10:19:15.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 207
+# Query_time: 4.171692  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 129877
+SET timestamp=1796120355;
+SELECT * FROM orders WHERE customer_id = 37463 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:19:34.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 208
+# Query_time: 1.135501  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 19732
+SET timestamp=1796120374;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (4653, 2193, 1657);
+# Time: 2026-12-01T10:19:39.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 209
+# Query_time: 4.283486  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 96454
+SET timestamp=1796120379;
+SELECT * FROM orders WHERE customer_id = 33455 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:19:47.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 210
+# Query_time: 5.177276  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2423232
+SET timestamp=1796120387;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-13';
+# Time: 2026-12-01T10:19:56.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 211
+# Query_time: 5.963101  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1331347
+SET timestamp=1796120396;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-26';
+# Time: 2026-12-01T10:20:14.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 212
+# Query_time: 7.320661  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2715379
+SET timestamp=1796120414;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-10';
+# Time: 2026-12-01T10:20:28.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 213
+# Query_time: 7.266939  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1739245
+SET timestamp=1796120428;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-20';
+# Time: 2026-12-01T10:20:38.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 214
+# Query_time: 5.917027  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2707859
+SET timestamp=1796120438;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-09';
+# Time: 2026-12-01T10:20:52.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 215
+# Query_time: 3.495312  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 195967
+SET timestamp=1796120452;
+SELECT * FROM orders WHERE customer_id = 16253 AND status = 'PAID';
+# Time: 2026-12-01T10:20:53.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 216
+# Query_time: 3.551620  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 353131
+SET timestamp=1796120453;
+SELECT * FROM orders WHERE customer_id = 39445 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:21:04.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 217
+# Query_time: 2.523980  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 196793
+SET timestamp=1796120464;
+SELECT * FROM orders WHERE customer_id = 37000 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:21:18.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 218
+# Query_time: 3.296239  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2797404
+SET timestamp=1796120478;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-25';
+# Time: 2026-12-01T10:21:21.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 219
+# Query_time: 4.887825  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1461315
+SET timestamp=1796120481;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-11';
+# Time: 2026-12-01T10:21:36.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 220
+# Query_time: 1.956091  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 262315
+SET timestamp=1796120496;
+SELECT * FROM orders WHERE customer_id = 29503 AND status = 'PENDING';
+# Time: 2026-12-01T10:21:56.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 221
+# Query_time: 0.933797  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 11625
+SET timestamp=1796120516;
+UPDATE inventory SET stock = stock - 4 WHERE sku IN (6506, 2700);
+# Time: 2026-12-01T10:21:59.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 222
+# Query_time: 0.887724  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 12355
+SET timestamp=1796120519;
+UPDATE inventory SET stock = stock - 1 WHERE sku IN (9287, 1276, 9218, 3953, 5557, 1880);
+# Time: 2026-12-01T10:22:10.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 223
+# Query_time: 2.637144  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 265274
+SET timestamp=1796120530;
+SELECT * FROM orders WHERE customer_id = 5257 AND status = 'PAID';
+# Time: 2026-12-01T10:22:18.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 224
+# Query_time: 1.859962  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 202010
+SET timestamp=1796120538;
+SELECT * FROM orders WHERE customer_id = 47633 AND status = 'PENDING';
+# Time: 2026-12-01T10:22:29.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 225
+# Query_time: 1.509348  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 6237
+SET timestamp=1796120549;
+UPDATE inventory SET stock = stock - 2 WHERE sku IN (9195, 5607);
+# Time: 2026-12-01T10:22:38.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 226
+# Query_time: 7.351724  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2535512
+SET timestamp=1796120558;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-05';
+# Time: 2026-12-01T10:22:40.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 227
+# Query_time: 10.029213  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 820654
+SET timestamp=1796120560;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%kang%';
+# Time: 2026-12-01T10:23:00.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 228
+# Query_time: 1.789341  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 152307
+SET timestamp=1796120580;
+SELECT * FROM orders WHERE customer_id = 41817 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:23:08.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 229
+# Query_time: 6.372430  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2926679
+SET timestamp=1796120588;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-28';
+# Time: 2026-12-01T10:23:18.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 230
+# Query_time: 2.877154  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 111072
+SET timestamp=1796120598;
+SELECT * FROM orders WHERE customer_id = 27435 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:23:31.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 231
+# Query_time: 4.205617  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1504984
+SET timestamp=1796120611;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-25';
+# Time: 2026-12-01T10:23:34.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 232
+# Query_time: 1.446948  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796120614;
+INSERT INTO audit_log (user_id, action, payload) VALUES (4772, 'update_profile', 'it''s ok');
+# Time: 2026-12-01T10:23:51.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 233
+# Query_time: 1.309446  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 281111
+SET timestamp=1796120631;
+SELECT * FROM orders WHERE customer_id = 2578 AND status = 'PAID';
+# Time: 2026-12-01T10:24:10.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 234
+# Query_time: 1.457693  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 262417
+SET timestamp=1796120650;
+SELECT * FROM orders WHERE customer_id = 26541 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:24:20.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 235
+# Query_time: 2.741167  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 50003
+SET timestamp=1796120660;
+SELECT * FROM orders WHERE customer_id = 9940 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:24:32.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 236
+# Query_time: 1.280507  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1139
+SET timestamp=1796120672;
+UPDATE inventory SET stock = stock - 1 WHERE sku IN (1638, 7135);
+# Time: 2026-12-01T10:24:39.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 237
+# Query_time: 3.670371  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 176178
+SET timestamp=1796120679;
+SELECT * FROM orders WHERE customer_id = 31439 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:24:56.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 238
+# Query_time: 2.751120  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 364388
+SET timestamp=1796120696;
+SELECT * FROM orders WHERE customer_id = 21642 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:25:06.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 239
+# Query_time: 2.762249  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 323401
+SET timestamp=1796120706;
+SELECT * FROM orders WHERE customer_id = 2011 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:25:24.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 240
+# Query_time: 5.260917  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1145321
+SET timestamp=1796120724;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-18';
+# Time: 2026-12-01T10:25:40.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 241
+# Query_time: 2.882676  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 58135
+SET timestamp=1796120740;
+SELECT * FROM orders WHERE customer_id = 46694 AND status = 'PAID';
+# Time: 2026-12-01T10:25:49.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 242
+# Query_time: 3.755081  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 287587
+SET timestamp=1796120749;
+SELECT * FROM orders WHERE customer_id = 30202 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:25:59.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 243
+# Query_time: 1.560252  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2918
+SET timestamp=1796120759;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (8016, 3904);
+# Time: 2026-12-01T10:26:10.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 244
+# Query_time: 0.841876  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 13157
+SET timestamp=1796120770;
+UPDATE inventory SET stock = stock - 2 WHERE sku IN (2091, 1899, 8930, 7488);
+# Time: 2026-12-01T10:26:15.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 245
+# Query_time: 6.913442  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1965468
+SET timestamp=1796120775;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-21';
+# Time: 2026-12-01T10:26:22.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 246
+# Query_time: 3.538563  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 115050
+SET timestamp=1796120782;
+SELECT * FROM orders WHERE customer_id = 31604 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:26:35.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 247
+# Query_time: 1.833529  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 66749
+SET timestamp=1796120795;
+SELECT * FROM orders WHERE customer_id = 24216 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:26:39.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 248
+# Query_time: 1.940621  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 328779
+SET timestamp=1796120799;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 32655 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:26:51.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 249
+# Query_time: 11.965768  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 895074
+SET timestamp=1796120811;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%choi%';
+# Time: 2026-12-01T10:27:00.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 250
+# Query_time: 1.477734  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 257261
+SET timestamp=1796120820;
+SELECT * FROM orders WHERE customer_id = 33862 AND status = 'PENDING';
+# Time: 2026-12-01T10:27:18.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 251
+# Query_time: 3.363470  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1490811
+SET timestamp=1796120838;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-13';
+# Time: 2026-12-01T10:27:19.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 252
+# Query_time: 8.642391  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2098412
+SET timestamp=1796120839;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-08';
+# Time: 2026-12-01T10:27:34.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 253
+# Query_time: 4.453675  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 174426
+SET timestamp=1796120854;
+SELECT * FROM orders WHERE customer_id = 22589 AND status = 'PENDING';
+# Time: 2026-12-01T10:27:52.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 254
+# Query_time: 7.830102  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2880562
+SET timestamp=1796120872;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-13';
+# Time: 2026-12-01T10:28:07.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 255
+# Query_time: 2.800893  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 65155
+SET timestamp=1796120887;
+SELECT * FROM orders WHERE customer_id = 46072 AND status = 'PAID';
+# Time: 2026-12-01T10:28:17.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 256
+# Query_time: 11.816174  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 887403
+SET timestamp=1796120897;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%kang%';
+# Time: 2026-12-01T10:28:21.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 257
+# Query_time: 2.981967  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 201445
+SET timestamp=1796120901;
+SELECT * FROM orders WHERE customer_id = 27973 AND status = 'PENDING';
+# Time: 2026-12-01T10:28:22.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 258
+# Query_time: 1.319828  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 3055
+SET timestamp=1796120902;
+UPDATE inventory SET stock = stock - 3 WHERE sku IN (9447, 6100, 1268);
+# Time: 2026-12-01T10:28:35.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 259
+# Query_time: 3.014777  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 265825
+SET timestamp=1796120915;
+SELECT * FROM orders WHERE customer_id = 28977 AND status = 'PAID';
+# Time: 2026-12-01T10:28:45.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 260
+# Query_time: 1.524041  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2265
+SET timestamp=1796120925;
+UPDATE inventory SET stock = stock - 1 WHERE sku IN (8201, 1482, 3625, 2168);
+# Time: 2026-12-01T10:28:46.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 261
+# Query_time: 1.144319  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796120926;
+INSERT INTO audit_log (user_id, action, payload) VALUES (325, 'logout', 'it''s ok');
+# Time: 2026-12-01T10:28:49.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 262
+# Query_time: 3.949161  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 311301
+SET timestamp=1796120929;
+SELECT * FROM orders WHERE customer_id = 21057 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:29:01.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 263
+# Query_time: 2.783616  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 224624
+SET timestamp=1796120941;
+SELECT * FROM orders WHERE customer_id = 8012 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:29:21.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 264
+# Query_time: 8.647220  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 595667
+SET timestamp=1796120961;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%lee%';
+# Time: 2026-12-01T10:29:34.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 265
+# Query_time: 1.102746  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 10502
+SET timestamp=1796120974;
+UPDATE inventory SET stock = stock - 2 WHERE sku IN (6694, 9777, 6610, 1030, 1927, 8940);
+# Time: 2026-12-01T10:29:38.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 266
+# Query_time: 1.558511  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 143505
+SET timestamp=1796120978;
+SELECT * FROM orders WHERE customer_id = 2292 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:29:44.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 267
+# Query_time: 2.611707  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 165077
+SET timestamp=1796120984;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 30992 AND status = 'PENDING';
+# Time: 2026-12-01T10:29:56.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 268
+# Query_time: 1.028415  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 14249
+SET timestamp=1796120996;
+UPDATE inventory SET stock = stock - 2 WHERE sku IN (8117, 6782, 1077);
+# Time: 2026-12-01T10:30:02.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 269
+# Query_time: 1.191570  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 18941
+SET timestamp=1796121002;
+UPDATE inventory SET stock = stock - 2 WHERE sku IN (8612, 2706, 4471, 9452);
+# Time: 2026-12-01T10:30:12.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 270
+# Query_time: 8.725522  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1305888
+SET timestamp=1796121012;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-24';
+# Time: 2026-12-01T10:30:29.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 271
+# Query_time: 1.585063  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 99600
+SET timestamp=1796121029;
+SELECT * FROM orders WHERE customer_id = 35262 AND status = 'PAID';
+# Time: 2026-12-01T10:30:35.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 272
+# Query_time: 3.854328  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 314195
+SET timestamp=1796121035;
+SELECT * FROM orders WHERE customer_id = 26923 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:30:42.000000Z
+# User@Host: app[app] @ [10.0.0.4]  Id: 273
+# Query_time: 1.187262  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796121042;
+INSERT INTO audit_log (user_id, action, payload) VALUES (4522, 'logout', 'done');
+# Time: 2026-12-01T10:30:47.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 274
+# Query_time: 3.003553  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 54462
+SET timestamp=1796121047;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 33183 AND status = 'PENDING';
+# Time: 2026-12-01T10:30:59.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 275
+# Query_time: 0.998961  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 7904
+SET timestamp=1796121059;
+UPDATE inventory SET stock = stock - 1 WHERE sku IN (1067, 3436, 9253, 2935);
+# Time: 2026-12-01T10:31:19.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 276
+# Query_time: 1.138414  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 0
+SET timestamp=1796121079;
+INSERT INTO audit_log (user_id, action, payload) VALUES (521, 'login', 'done');
+# Time: 2026-12-01T10:31:35.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 277
+# Query_time: 1.929266  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 9883
+SET timestamp=1796121095;
+UPDATE inventory SET stock = stock - 5 WHERE sku IN (5120, 5736, 3589, 6816, 8075, 9560);
+# Time: 2026-12-01T10:31:47.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 278
+# Query_time: 1.876418  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 3657
+SET timestamp=1796121107;
+UPDATE inventory SET stock = stock - 2 WHERE sku IN (8889, 8748, 2426, 1639);
+# Time: 2026-12-01T10:31:53.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 279
+# Query_time: 2.119965  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 296261
+SET timestamp=1796121113;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 22853 AND status = 'PENDING';
+# Time: 2026-12-01T10:31:56.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 280
+# Query_time: 2.240539  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 106147
+SET timestamp=1796121116;
+SELECT * FROM orders WHERE customer_id = 758 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:32:06.000000Z
+# User@Host: app[app] @ [10.0.0.7]  Id: 281
+# Query_time: 3.838045  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 382260
+SET timestamp=1796121126;
+SELECT * FROM orders WHERE customer_id = 17539 AND status = 'PENDING';
+# Time: 2026-12-01T10:32:10.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 282
+# Query_time: 5.767829  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2499301
+SET timestamp=1796121130;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-19';
+# Time: 2026-12-01T10:32:12.000000Z
+# User@Host: app[app] @ [10.0.0.2]  Id: 283
+# Query_time: 3.958683  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 168439
+SET timestamp=1796121132;
+SELECT * FROM orders WHERE customer_id = 14156 AND status = 'SHIPPED';
+# Time: 2026-12-01T10:32:25.000000Z
+# User@Host: app[app] @ [10.0.0.9]  Id: 284
+# Query_time: 5.816415  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 735942
+SET timestamp=1796121145;
+SELECT u.name, o.total FROM users u JOIN orders o ON o.user_id = u.id WHERE u.email LIKE '%jung%';
+# Time: 2026-12-01T10:32:37.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 285
+# Query_time: 3.040663  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 224742
+SET timestamp=1796121157;
+/* app=web */ SELECT * FROM orders WHERE customer_id = 19762 AND status = 'CANCELLED';
+# Time: 2026-12-01T10:32:39.000000Z
+# User@Host: app[app] @ [10.0.0.5]  Id: 286
+# Query_time: 4.165012  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1821565
+SET timestamp=1796121159;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-20';
+# Time: 2026-12-01T10:32:59.000000Z
+# User@Host: app[app] @ [10.0.0.6]  Id: 287
+# Query_time: 6.788989  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 2261580
+SET timestamp=1796121179;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-16';
+# Time: 2026-12-01T10:33:05.000000Z
+# User@Host: app[app] @ [10.0.0.8]  Id: 288
+# Query_time: 7.991181  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 1487507
+SET timestamp=1796121185;
+SELECT COUNT(*) FROM events WHERE created_at >= '2026-11-26';
+# Time: 2026-12-01T10:33:16.000000Z
+# User@Host: app[app] @ [10.0.0.3]  Id: 289
+# Query_time: 4.151568  Lock_time: 0.000100 Rows_sent: 1  Rows_examined: 317966
+SET timestamp=1796121196;
+SELECT * FROM orders WHERE customer_id = 17604 AND status = 'SHIPPED';

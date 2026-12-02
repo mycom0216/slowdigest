@@ -1,0 +1,365 @@
+2026-12-01 10:00:17.062 UTC [4000] LOG:  duration: 1161.230 ms  statement: SELECT * FROM orders WHERE customer_id = 9515 ORDER BY created_at DESC
+2026-12-01 10:00:27.597 UTC [4001] LOG:  duration: 2100.341 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (23084, 75972, 24212, 31145, 21612, 58345)
+	GROUP BY product_id
+2026-12-01 10:00:27.597 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:00:28.541 UTC [4002] LOG:  duration: 2439.345 ms  statement: SELECT * FROM logs WHERE message ILIKE '%lee%'
+2026-12-01 10:00:39.992 UTC [4003] LOG:  duration: 1291.670 ms  statement: SELECT * FROM orders WHERE customer_id = 9003 ORDER BY created_at DESC
+2026-12-01 10:00:57.866 UTC [4004] LOG:  duration: 334.953 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'b69b9ea9f97a'
+2026-12-01 10:01:12.556 UTC [4005] LOG:  duration: 2430.237 ms  statement: SELECT * FROM orders WHERE customer_id = 45218 ORDER BY created_at DESC
+2026-12-01 10:01:23.875 UTC [4006] LOG:  duration: 2010.855 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (88149, 75664, 63545)
+	GROUP BY product_id
+2026-12-01 10:01:37.001 UTC [4007] LOG:  duration: 723.148 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (61931, 73037, 66348, 41323, 78358, 67298)
+	GROUP BY product_id
+2026-12-01 10:01:55.974 UTC [4008] LOG:  duration: 2146.845 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (8306, 32086)
+	GROUP BY product_id
+2026-12-01 10:02:11.264 UTC [4009] LOG:  duration: 879.653 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '9a2795f7cdcd'
+2026-12-01 10:02:24.420 UTC [4010] LOG:  duration: 2391.976 ms  statement: SELECT * FROM orders WHERE customer_id = 21578 ORDER BY created_at DESC
+2026-12-01 10:02:35.872 UTC [4011] LOG:  duration: 623.155 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (68550, 6508, 37971, 38818, 22582)
+	GROUP BY product_id
+2026-12-01 10:02:40.592 UTC [4012] LOG:  duration: 1445.220 ms  statement: SELECT * FROM orders WHERE customer_id = 10553 ORDER BY created_at DESC
+2026-12-01 10:03:00.150 UTC [4013] LOG:  duration: 2797.570 ms  statement: SELECT * FROM orders WHERE customer_id = 27876 ORDER BY created_at DESC
+2026-12-01 10:03:12.252 UTC [4014] LOG:  duration: 598.422 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = '2b67fdc9132e'
+2026-12-01 10:03:18.125 UTC [4015] LOG:  duration: 7949.535 ms  statement: SELECT * FROM logs WHERE message ILIKE '%kang%'
+2026-12-01 10:03:18.125 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:03:31.444 UTC [4016] LOG:  duration: 697.830 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '9fe29d22e144'
+2026-12-01 10:03:44.400 UTC [4017] LOG:  duration: 773.356 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'a7ee5b8ccaa7'
+2026-12-01 10:03:50.868 UTC [4018] LOG:  duration: 2363.188 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (63683, 85827, 55423, 26766, 25605, 87413, 71093)
+	GROUP BY product_id
+2026-12-01 10:04:05.757 UTC [4019] LOG:  duration: 845.692 ms  statement: SELECT * FROM orders WHERE customer_id = 12238 ORDER BY created_at DESC
+2026-12-01 10:04:13.710 UTC [4020] LOG:  duration: 510.246 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (48882, 87532, 65533, 6770)
+	GROUP BY product_id
+2026-12-01 10:04:26.719 UTC [4021] LOG:  duration: 819.805 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = 'b4707c204ae5'
+2026-12-01 10:04:30.945 UTC [4022] LOG:  duration: 2390.478 ms  statement: SELECT * FROM orders WHERE customer_id = 16033 ORDER BY created_at DESC
+2026-12-01 10:04:42.193 UTC [4023] LOG:  duration: 823.054 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'fd838a6ab8e9'
+2026-12-01 10:04:59.215 UTC [4024] LOG:  duration: 2922.026 ms  statement: SELECT * FROM orders WHERE customer_id = 10476 ORDER BY created_at DESC
+2026-12-01 10:05:04.214 UTC [4025] LOG:  duration: 1492.034 ms  statement: SELECT * FROM orders WHERE customer_id = 32261 ORDER BY created_at DESC
+2026-12-01 10:05:16.420 UTC [4026] LOG:  duration: 785.042 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '0e4a64251852'
+2026-12-01 10:05:19.573 UTC [4027] LOG:  duration: 779.539 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '14be7ed7aea5'
+2026-12-01 10:05:27.546 UTC [4028] LOG:  duration: 2193.588 ms  statement: SELECT * FROM orders WHERE customer_id = 6125 ORDER BY created_at DESC
+2026-12-01 10:05:33.181 UTC [4029] LOG:  duration: 2493.962 ms  statement: SELECT * FROM orders WHERE customer_id = 18499 ORDER BY created_at DESC
+2026-12-01 10:05:39.432 UTC [4030] LOG:  duration: 1856.261 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (71848, 2753)
+	GROUP BY product_id
+2026-12-01 10:05:58.124 UTC [4031] LOG:  duration: 839.413 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = '7fa3b67db444'
+2026-12-01 10:06:04.697 UTC [4032] LOG:  duration: 744.622 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'fb38e95329ca'
+2026-12-01 10:06:15.232 UTC [4033] LOG:  duration: 1491.186 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (30822, 27000)
+	GROUP BY product_id
+2026-12-01 10:06:30.301 UTC [4034] LOG:  duration: 352.769 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '6aebf2a9d1d0'
+2026-12-01 10:06:48.386 UTC [4035] LOG:  duration: 1218.636 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (81245, 22050, 18946)
+	GROUP BY product_id
+2026-12-01 10:07:00.010 UTC [4036] LOG:  duration: 2785.952 ms  statement: SELECT * FROM orders WHERE customer_id = 33016 ORDER BY created_at DESC
+2026-12-01 10:07:03.109 UTC [4037] LOG:  duration: 2504.251 ms  statement: SELECT * FROM orders WHERE customer_id = 4341 ORDER BY created_at DESC
+2026-12-01 10:07:09.095 UTC [4038] LOG:  duration: 1451.027 ms  statement: SELECT * FROM orders WHERE customer_id = 19529 ORDER BY created_at DESC
+2026-12-01 10:07:18.337 UTC [4039] LOG:  duration: 4020.511 ms  statement: SELECT * FROM logs WHERE message ILIKE '%park%'
+2026-12-01 10:07:28.871 UTC [4040] LOG:  duration: 870.667 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '2a27ee993c8a'
+2026-12-01 10:07:46.620 UTC [4041] LOG:  duration: 300.370 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '0f91a0d26911'
+2026-12-01 10:07:58.280 UTC [4042] LOG:  duration: 952.880 ms  statement: SELECT * FROM orders WHERE customer_id = 27341 ORDER BY created_at DESC
+2026-12-01 10:08:10.698 UTC [4043] LOG:  duration: 2079.197 ms  statement: SELECT * FROM orders WHERE customer_id = 47425 ORDER BY created_at DESC
+2026-12-01 10:08:27.300 UTC [4044] LOG:  duration: 2036.703 ms  statement: SELECT * FROM orders WHERE customer_id = 17647 ORDER BY created_at DESC
+2026-12-01 10:08:31.157 UTC [4045] LOG:  duration: 632.996 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (54440, 48035, 86064, 65085, 83510, 6737, 80196)
+	GROUP BY product_id
+2026-12-01 10:08:34.925 UTC [4046] LOG:  duration: 707.099 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '81c509646f41'
+2026-12-01 10:08:49.939 UTC [4047] LOG:  duration: 2204.597 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (31894, 48583, 21866, 76653, 53440, 72431, 61785)
+	GROUP BY product_id
+2026-12-01 10:09:05.454 UTC [4048] LOG:  duration: 877.347 ms  statement: SELECT * FROM orders WHERE customer_id = 25815 ORDER BY created_at DESC
+2026-12-01 10:09:12.945 UTC [4049] LOG:  duration: 602.724 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (9858, 52017, 83620)
+	GROUP BY product_id
+2026-12-01 10:09:28.755 UTC [4050] LOG:  duration: 1255.750 ms  statement: SELECT * FROM orders WHERE customer_id = 34408 ORDER BY created_at DESC
+2026-12-01 10:09:43.440 UTC [4051] LOG:  duration: 476.758 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '7059168c6012'
+2026-12-01 10:09:58.008 UTC [4052] LOG:  duration: 895.533 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (13269, 34547, 60302, 88744, 84560)
+	GROUP BY product_id
+2026-12-01 10:10:14.501 UTC [4053] LOG:  duration: 966.481 ms  statement: SELECT * FROM orders WHERE customer_id = 2720 ORDER BY created_at DESC
+2026-12-01 10:10:32.780 UTC [4054] LOG:  duration: 670.820 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = '496f39ee0efb'
+2026-12-01 10:10:34.866 UTC [4055] LOG:  duration: 525.414 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (1173, 1623, 76206, 61244, 87405, 35413, 33356)
+	GROUP BY product_id
+2026-12-01 10:10:42.925 UTC [4056] LOG:  duration: 2758.148 ms  statement: SELECT * FROM orders WHERE customer_id = 43887 ORDER BY created_at DESC
+2026-12-01 10:10:43.527 UTC [4057] LOG:  duration: 1958.304 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (43841, 29715, 86045, 57697)
+	GROUP BY product_id
+2026-12-01 10:11:00.923 UTC [4058] LOG:  duration: 2712.545 ms  statement: SELECT * FROM orders WHERE customer_id = 35926 ORDER BY created_at DESC
+2026-12-01 10:11:04.639 UTC [4059] LOG:  duration: 2412.082 ms  statement: SELECT * FROM orders WHERE customer_id = 4906 ORDER BY created_at DESC
+2026-12-01 10:11:22.907 UTC [4060] LOG:  duration: 819.393 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '092790d83e5b'
+2026-12-01 10:11:24.912 UTC [4061] LOG:  duration: 452.779 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = '6ab31e75e71f'
+2026-12-01 10:11:33.470 UTC [4062] LOG:  duration: 5289.493 ms  statement: SELECT * FROM logs WHERE message ILIKE '%jung%'
+2026-12-01 10:11:37.140 UTC [4063] LOG:  duration: 777.756 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '28a71ef508f0'
+2026-12-01 10:11:50.764 UTC [4064] LOG:  duration: 859.424 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '7bd1fb34f96d'
+2026-12-01 10:11:59.874 UTC [4065] LOG:  duration: 863.133 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'ae26d821dd97'
+2026-12-01 10:11:59.874 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:12:09.453 UTC [4066] LOG:  duration: 1007.777 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (12425, 89230, 87507, 50213, 1944, 18582)
+	GROUP BY product_id
+2026-12-01 10:12:23.568 UTC [4067] LOG:  duration: 2124.943 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (77865, 19827, 83199, 47041, 37430, 49422)
+	GROUP BY product_id
+2026-12-01 10:12:34.481 UTC [4068] LOG:  duration: 1885.182 ms  statement: SELECT * FROM orders WHERE customer_id = 25840 ORDER BY created_at DESC
+2026-12-01 10:12:46.525 UTC [4069] LOG:  duration: 2323.271 ms  statement: SELECT * FROM orders WHERE customer_id = 25701 ORDER BY created_at DESC
+2026-12-01 10:12:47.143 UTC [4070] LOG:  duration: 667.530 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '7220ec33fd26'
+2026-12-01 10:13:02.476 UTC [4071] LOG:  duration: 1070.744 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (76250, 24997, 49288, 51404)
+	GROUP BY product_id
+2026-12-01 10:13:15.996 UTC [4072] LOG:  duration: 1089.013 ms  statement: SELECT * FROM orders WHERE customer_id = 34419 ORDER BY created_at DESC
+2026-12-01 10:13:32.142 UTC [4073] LOG:  duration: 608.848 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '98595b5a5be3'
+2026-12-01 10:13:50.357 UTC [4074] LOG:  duration: 981.180 ms  statement: SELECT * FROM orders WHERE customer_id = 7267 ORDER BY created_at DESC
+2026-12-01 10:13:50.357 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:13:57.999 UTC [4075] LOG:  duration: 1482.633 ms  statement: SELECT * FROM orders WHERE customer_id = 11460 ORDER BY created_at DESC
+2026-12-01 10:14:05.072 UTC [4076] LOG:  duration: 2065.636 ms  statement: SELECT * FROM logs WHERE message ILIKE '%lee%'
+2026-12-01 10:14:11.840 UTC [4077] LOG:  duration: 813.046 ms  statement: SELECT * FROM orders WHERE customer_id = 44741 ORDER BY created_at DESC
+2026-12-01 10:14:12.196 UTC [4078] LOG:  duration: 2520.718 ms  statement: SELECT * FROM orders WHERE customer_id = 10907 ORDER BY created_at DESC
+2026-12-01 10:14:14.563 UTC [4079] LOG:  duration: 1420.006 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (67533, 24910, 88719, 36585)
+	GROUP BY product_id
+2026-12-01 10:14:31.266 UTC [4080] LOG:  duration: 589.555 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (35337, 43519, 16104, 6912, 7837, 38360)
+	GROUP BY product_id
+2026-12-01 10:14:40.697 UTC [4081] LOG:  duration: 1205.168 ms  statement: SELECT * FROM orders WHERE customer_id = 28187 ORDER BY created_at DESC
+2026-12-01 10:14:52.928 UTC [4082] LOG:  duration: 1413.369 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (13565, 50118, 71140, 58440, 11795, 24206, 63833)
+	GROUP BY product_id
+2026-12-01 10:14:58.323 UTC [4083] LOG:  duration: 1977.766 ms  statement: SELECT * FROM orders WHERE customer_id = 16387 ORDER BY created_at DESC
+2026-12-01 10:15:07.938 UTC [4084] LOG:  duration: 2124.858 ms  statement: SELECT * FROM orders WHERE customer_id = 19259 ORDER BY created_at DESC
+2026-12-01 10:15:27.265 UTC [4085] LOG:  duration: 1872.089 ms  statement: SELECT * FROM orders WHERE customer_id = 1423 ORDER BY created_at DESC
+2026-12-01 10:15:33.907 UTC [4086] LOG:  duration: 4777.478 ms  statement: SELECT * FROM logs WHERE message ILIKE '%kang%'
+2026-12-01 10:15:40.472 UTC [4087] LOG:  duration: 446.461 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = 'd97c96bff66e'
+2026-12-01 10:15:41.739 UTC [4088] LOG:  duration: 6314.452 ms  statement: SELECT * FROM logs WHERE message ILIKE '%lee%'
+2026-12-01 10:15:48.222 UTC [4089] LOG:  duration: 851.329 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '0531e6ee7d09'
+2026-12-01 10:15:54.875 UTC [4090] LOG:  duration: 5918.095 ms  statement: SELECT * FROM logs WHERE message ILIKE '%choi%'
+2026-12-01 10:16:14.254 UTC [4091] LOG:  duration: 1091.272 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (17445, 24572, 1458, 63236, 39668, 64992)
+	GROUP BY product_id
+2026-12-01 10:16:15.779 UTC [4092] LOG:  duration: 1900.274 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (32826, 28902, 18666, 2858, 76130, 34368, 79454)
+	GROUP BY product_id
+2026-12-01 10:16:24.661 UTC [4093] LOG:  duration: 827.534 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = '34ca9ab84d00'
+2026-12-01 10:16:30.838 UTC [4094] LOG:  duration: 558.757 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'e24aabbe7f95'
+2026-12-01 10:16:37.308 UTC [4095] LOG:  duration: 1609.860 ms  statement: SELECT * FROM orders WHERE customer_id = 27692 ORDER BY created_at DESC
+2026-12-01 10:16:39.054 UTC [4096] LOG:  duration: 1724.378 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (38743, 63263)
+	GROUP BY product_id
+2026-12-01 10:16:51.461 UTC [4097] LOG:  duration: 821.362 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'e68ea116635c'
+2026-12-01 10:17:05.196 UTC [4098] LOG:  duration: 2629.296 ms  statement: SELECT * FROM orders WHERE customer_id = 2771 ORDER BY created_at DESC
+2026-12-01 10:17:25.811 UTC [4099] LOG:  duration: 759.665 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (71250, 77460, 80376, 11550, 58085, 70468, 55171)
+	GROUP BY product_id
+2026-12-01 10:17:25.811 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:17:31.278 UTC [4100] LOG:  duration: 1286.459 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (15731, 64216)
+	GROUP BY product_id
+2026-12-01 10:17:39.380 UTC [4101] LOG:  duration: 751.149 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '8d48e8a645bf'
+2026-12-01 10:17:57.500 UTC [4102] LOG:  duration: 2094.935 ms  statement: SELECT * FROM orders WHERE customer_id = 38259 ORDER BY created_at DESC
+2026-12-01 10:18:17.874 UTC [4103] LOG:  duration: 2367.139 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (8838, 1831, 8320, 28152, 34020)
+	GROUP BY product_id
+2026-12-01 10:18:20.636 UTC [4104] LOG:  duration: 2415.131 ms  statement: SELECT * FROM orders WHERE customer_id = 45756 ORDER BY created_at DESC
+2026-12-01 10:18:33.498 UTC [4105] LOG:  duration: 2609.994 ms  statement: SELECT * FROM orders WHERE customer_id = 13837 ORDER BY created_at DESC
+2026-12-01 10:18:47.438 UTC [4106] LOG:  duration: 1467.556 ms  statement: SELECT * FROM orders WHERE customer_id = 33038 ORDER BY created_at DESC
+2026-12-01 10:18:48.826 UTC [4107] LOG:  duration: 610.932 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'be3dae05fa7e'
+2026-12-01 10:18:50.024 UTC [4108] LOG:  duration: 1979.860 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (16966, 29397)
+	GROUP BY product_id
+2026-12-01 10:19:10.395 UTC [4109] LOG:  duration: 388.828 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '8fbd338c1e7f'
+2026-12-01 10:19:10.395 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:19:11.007 UTC [4110] LOG:  duration: 1291.182 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (88780, 89816, 52024, 82355, 9212, 26510)
+	GROUP BY product_id
+2026-12-01 10:19:23.675 UTC [4111] LOG:  duration: 1618.049 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (673, 23832, 12828)
+	GROUP BY product_id
+2026-12-01 10:19:41.191 UTC [4112] LOG:  duration: 549.464 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '82bb5d2aae09'
+2026-12-01 10:20:01.501 UTC [4113] LOG:  duration: 1388.345 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (31432, 37482, 20292)
+	GROUP BY product_id
+2026-12-01 10:20:05.587 UTC [4114] LOG:  duration: 2869.668 ms  statement: SELECT * FROM logs WHERE message ILIKE '%park%'
+2026-12-01 10:20:11.112 UTC [4115] LOG:  duration: 1087.500 ms  statement: SELECT * FROM orders WHERE customer_id = 23834 ORDER BY created_at DESC
+2026-12-01 10:20:11.112 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:20:19.707 UTC [4116] LOG:  duration: 1508.301 ms  statement: SELECT * FROM orders WHERE customer_id = 8320 ORDER BY created_at DESC
+2026-12-01 10:20:23.300 UTC [4117] LOG:  duration: 804.080 ms  statement: SELECT * FROM orders WHERE customer_id = 29515 ORDER BY created_at DESC
+2026-12-01 10:20:38.077 UTC [4118] LOG:  duration: 3737.143 ms  statement: SELECT * FROM logs WHERE message ILIKE '%kang%'
+2026-12-01 10:20:42.908 UTC [4119] LOG:  duration: 4513.092 ms  statement: SELECT * FROM logs WHERE message ILIKE '%kim%'
+2026-12-01 10:20:58.366 UTC [4120] LOG:  duration: 1149.632 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (78924, 27821, 43428, 86383, 38111, 51531, 55241)
+	GROUP BY product_id
+2026-12-01 10:21:15.758 UTC [4121] LOG:  duration: 337.148 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'a17d2275cfad'
+2026-12-01 10:21:25.989 UTC [4122] LOG:  duration: 1768.511 ms  statement: SELECT * FROM orders WHERE customer_id = 37738 ORDER BY created_at DESC
+2026-12-01 10:21:34.991 UTC [4123] LOG:  duration: 851.652 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = 'e01931631197'
+2026-12-01 10:21:37.626 UTC [4124] LOG:  duration: 410.891 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '9091fc9b711b'
+2026-12-01 10:21:49.836 UTC [4125] LOG:  duration: 1666.347 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (9747, 78179, 24054, 21217)
+	GROUP BY product_id
+2026-12-01 10:21:52.032 UTC [4126] LOG:  duration: 7231.553 ms  statement: SELECT * FROM logs WHERE message ILIKE '%choi%'
+2026-12-01 10:21:53.681 UTC [4127] LOG:  duration: 654.454 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (79600, 78582, 51718, 66306)
+	GROUP BY product_id
+2026-12-01 10:22:06.995 UTC [4128] LOG:  duration: 1938.557 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (25055, 89085, 13052, 11752)
+	GROUP BY product_id
+2026-12-01 10:22:08.161 UTC [4129] LOG:  duration: 1168.387 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (31272, 12983, 2509)
+	GROUP BY product_id
+2026-12-01 10:22:08.161 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:22:11.014 UTC [4130] LOG:  duration: 1973.093 ms  statement: SELECT * FROM orders WHERE customer_id = 39870 ORDER BY created_at DESC
+2026-12-01 10:22:11.014 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:22:27.017 UTC [4131] LOG:  duration: 1621.157 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (29641, 12324)
+	GROUP BY product_id
+2026-12-01 10:22:39.053 UTC [4132] LOG:  duration: 1859.251 ms  statement: SELECT * FROM orders WHERE customer_id = 33760 ORDER BY created_at DESC
+2026-12-01 10:22:41.070 UTC [4133] LOG:  duration: 375.360 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '035690377b56'
+2026-12-01 10:22:58.574 UTC [4134] LOG:  duration: 409.877 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = '999fd92c6c6f'
+2026-12-01 10:23:13.745 UTC [4135] LOG:  duration: 7746.888 ms  statement: SELECT * FROM logs WHERE message ILIKE '%jung%'
+2026-12-01 10:23:14.281 UTC [4136] LOG:  duration: 1682.308 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (45970, 46663, 31915, 74775, 14851, 1225)
+	GROUP BY product_id
+2026-12-01 10:23:21.459 UTC [4137] LOG:  duration: 5680.079 ms  statement: SELECT * FROM logs WHERE message ILIKE '%lee%'
+2026-12-01 10:23:36.569 UTC [4138] LOG:  duration: 316.360 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '7c70f2670e57'
+2026-12-01 10:23:48.448 UTC [4139] LOG:  duration: 1866.003 ms  statement: SELECT * FROM orders WHERE customer_id = 7078 ORDER BY created_at DESC
+2026-12-01 10:23:59.101 UTC [4140] LOG:  duration: 4751.113 ms  statement: SELECT * FROM logs WHERE message ILIKE '%choi%'
+2026-12-01 10:24:08.421 UTC [4141] LOG:  duration: 1815.414 ms  statement: SELECT * FROM orders WHERE customer_id = 33914 ORDER BY created_at DESC
+2026-12-01 10:24:12.496 UTC [4142] LOG:  duration: 2812.913 ms  statement: SELECT * FROM orders WHERE customer_id = 21605 ORDER BY created_at DESC
+2026-12-01 10:24:25.257 UTC [4143] LOG:  duration: 510.543 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'ae29adb9a400'
+2026-12-01 10:24:32.103 UTC [4144] LOG:  duration: 1548.043 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (76692, 82417)
+	GROUP BY product_id
+2026-12-01 10:24:46.312 UTC [4145] LOG:  duration: 441.240 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'dd28cc423fad'
+2026-12-01 10:25:04.713 UTC [4146] LOG:  duration: 321.165 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '95c6e059b316'
+2026-12-01 10:25:16.912 UTC [4147] LOG:  duration: 848.399 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (8320, 79719, 37447, 72298)
+	GROUP BY product_id
+2026-12-01 10:25:35.342 UTC [4148] LOG:  duration: 1168.492 ms  statement: SELECT * FROM orders WHERE customer_id = 8511 ORDER BY created_at DESC
+2026-12-01 10:25:44.402 UTC [4149] LOG:  duration: 350.709 ms  execute S_1: UPDATE sessions SET last_seen = now() WHERE token = '2250ad84f864'
+2026-12-01 10:25:46.574 UTC [4150] LOG:  duration: 1457.912 ms  statement: SELECT * FROM orders WHERE customer_id = 13621 ORDER BY created_at DESC
+2026-12-01 10:25:56.805 UTC [4151] LOG:  duration: 455.185 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '420ba6dadae7'
+2026-12-01 10:26:07.980 UTC [4152] LOG:  duration: 1283.992 ms  statement: SELECT * FROM orders WHERE customer_id = 227 ORDER BY created_at DESC
+2026-12-01 10:26:11.835 UTC [4153] LOG:  duration: 1399.286 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (45902, 32073, 21198)
+	GROUP BY product_id
+2026-12-01 10:26:11.835 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:26:28.842 UTC [4154] LOG:  duration: 404.377 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '1849072d439f'
+2026-12-01 10:26:48.931 UTC [4155] LOG:  duration: 2068.698 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (43762, 45931, 49349)
+	GROUP BY product_id
+2026-12-01 10:26:48.931 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:26:53.574 UTC [4156] LOG:  duration: 1010.893 ms  statement: SELECT * FROM orders WHERE customer_id = 9804 ORDER BY created_at DESC
+2026-12-01 10:27:10.606 UTC [4157] LOG:  duration: 570.548 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'e021947f96c9'
+2026-12-01 10:27:27.645 UTC [4158] LOG:  duration: 1184.824 ms  statement: SELECT * FROM orders WHERE customer_id = 20123 ORDER BY created_at DESC
+2026-12-01 10:27:38.429 UTC [4159] LOG:  duration: 362.587 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '10275a2eb44e'
+2026-12-01 10:27:50.552 UTC [4160] LOG:  duration: 2449.754 ms  statement: SELECT * FROM orders WHERE customer_id = 9859 ORDER BY created_at DESC
+2026-12-01 10:28:08.298 UTC [4161] LOG:  duration: 989.209 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (2654, 59765, 67528, 78310, 81597, 19130)
+	GROUP BY product_id
+2026-12-01 10:28:09.783 UTC [4162] LOG:  duration: 2138.541 ms  statement: SELECT * FROM orders WHERE customer_id = 40505 ORDER BY created_at DESC
+2026-12-01 10:28:20.180 UTC [4163] LOG:  duration: 521.646 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'f3dc05f1e811'
+2026-12-01 10:28:28.889 UTC [4164] LOG:  duration: 1492.663 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (26023, 20196, 25703, 33840, 87274, 67602, 29397)
+	GROUP BY product_id
+2026-12-01 10:28:28.889 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:28:44.320 UTC [4165] LOG:  duration: 1730.377 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (57323, 40467, 9238, 41587)
+	GROUP BY product_id
+2026-12-01 10:28:56.467 UTC [4166] LOG:  duration: 1217.938 ms  statement: SELECT * FROM orders WHERE customer_id = 45143 ORDER BY created_at DESC
+2026-12-01 10:29:01.835 UTC [4167] LOG:  duration: 854.021 ms  statement: SELECT * FROM orders WHERE customer_id = 43012 ORDER BY created_at DESC
+2026-12-01 10:29:01.835 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:29:06.995 UTC [4168] LOG:  duration: 792.038 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'bd8395329325'
+2026-12-01 10:29:11.796 UTC [4169] LOG:  duration: 1528.057 ms  statement: SELECT * FROM orders WHERE customer_id = 14242 ORDER BY created_at DESC
+2026-12-01 10:29:12.962 UTC [4170] LOG:  duration: 891.355 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'cff14e15e396'
+2026-12-01 10:29:21.774 UTC [4171] LOG:  duration: 673.283 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (3387, 89142, 46711)
+	GROUP BY product_id
+2026-12-01 10:29:29.917 UTC [4172] LOG:  duration: 988.300 ms  statement: SELECT * FROM orders WHERE customer_id = 20273 ORDER BY created_at DESC
+2026-12-01 10:29:29.917 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:29:32.444 UTC [4173] LOG:  duration: 4961.787 ms  statement: SELECT * FROM logs WHERE message ILIKE '%jung%'
+2026-12-01 10:29:51.161 UTC [4174] LOG:  duration: 1160.128 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (46481, 23030)
+	GROUP BY product_id
+2026-12-01 10:30:02.038 UTC [4175] LOG:  duration: 885.529 ms  statement: SELECT * FROM orders WHERE customer_id = 10993 ORDER BY created_at DESC
+2026-12-01 10:30:02.038 UTC [1] LOG:  checkpoint starting: time
+2026-12-01 10:30:22.716 UTC [4176] LOG:  duration: 656.459 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '3bdd2226ce7d'
+2026-12-01 10:30:29.294 UTC [4177] LOG:  duration: 524.856 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'c3a9d862cbb8'
+2026-12-01 10:30:44.382 UTC [4178] LOG:  duration: 2638.858 ms  statement: SELECT * FROM logs WHERE message ILIKE '%jung%'
+2026-12-01 10:30:56.650 UTC [4179] LOG:  duration: 3626.110 ms  statement: SELECT * FROM logs WHERE message ILIKE '%lee%'
+2026-12-01 10:31:13.038 UTC [4180] LOG:  duration: 898.369 ms  statement: SELECT * FROM orders WHERE customer_id = 8229 ORDER BY created_at DESC
+2026-12-01 10:31:16.221 UTC [4181] LOG:  duration: 874.304 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '2ad4239e401b'
+2026-12-01 10:31:21.894 UTC [4182] LOG:  duration: 2142.941 ms  statement: SELECT * FROM orders WHERE customer_id = 30290 ORDER BY created_at DESC
+2026-12-01 10:31:31.813 UTC [4183] LOG:  duration: 387.416 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '19d30445b36c'
+2026-12-01 10:31:41.382 UTC [4184] LOG:  duration: 2113.669 ms  statement: SELECT * FROM orders WHERE customer_id = 6059 ORDER BY created_at DESC
+2026-12-01 10:31:44.926 UTC [4185] LOG:  duration: 766.642 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (28449, 58136, 57055, 2443, 8210)
+	GROUP BY product_id
+2026-12-01 10:31:45.481 UTC [4186] LOG:  duration: 516.928 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '46a7718f1083'
+2026-12-01 10:31:48.959 UTC [4187] LOG:  duration: 1180.439 ms  statement: SELECT product_id, SUM(qty)
+	FROM order_items
+	WHERE order_id IN (14727, 29716, 68274, 41634, 33494, 19333)
+	GROUP BY product_id
+2026-12-01 10:32:01.890 UTC [4188] LOG:  duration: 2160.566 ms  statement: SELECT * FROM orders WHERE customer_id = 25567 ORDER BY created_at DESC
+2026-12-01 10:32:13.558 UTC [4189] LOG:  duration: 871.020 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '65d703657bac'
+2026-12-01 10:32:31.553 UTC [4190] LOG:  duration: 1457.319 ms  statement: SELECT * FROM orders WHERE customer_id = 49125 ORDER BY created_at DESC
+2026-12-01 10:32:49.737 UTC [4191] LOG:  duration: 515.732 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '426ef3879366'
+2026-12-01 10:32:53.145 UTC [4192] LOG:  duration: 2083.937 ms  statement: SELECT * FROM orders WHERE customer_id = 8735 ORDER BY created_at DESC
+2026-12-01 10:33:02.351 UTC [4193] LOG:  duration: 636.081 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'b615b50e7b00'
+2026-12-01 10:33:06.703 UTC [4194] LOG:  duration: 2801.921 ms  statement: SELECT * FROM logs WHERE message ILIKE '%jung%'
+2026-12-01 10:33:23.016 UTC [4195] LOG:  duration: 1580.111 ms  statement: SELECT * FROM orders WHERE customer_id = 49934 ORDER BY created_at DESC
+2026-12-01 10:33:42.716 UTC [4196] LOG:  duration: 437.441 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = '1fb9c20f29ec'
+2026-12-01 10:34:01.201 UTC [4197] LOG:  duration: 389.943 ms  statement: UPDATE sessions SET last_seen = now() WHERE token = 'd16336f0de3b'
+2026-12-01 10:34:11.010 UTC [4198] LOG:  duration: 2509.036 ms  statement: SELECT * FROM logs WHERE message ILIKE '%kang%'
+2026-12-01 10:34:29.070 UTC [4199] LOG:  duration: 1353.539 ms  statement: SELECT * FROM orders WHERE customer_id = 37853 ORDER BY created_at DESC
