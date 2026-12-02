@@ -28,7 +28,7 @@ python samples/make_samples.py   # 합성 샘플 재생성 (고정 시드)
 src/slowdigest/  parser · fingerprint · aggregate · report · cli
 samples/         mysql_slow.log, pg.log (합성 데이터), make_samples.py (고정 시드 생성기)
 tests/           unittest 20개
-docs/            요구사항 분석서·명세서, 개발일정표, 포트폴리오, 순서도
+docs/            요구사항 분석서·명세서, 개발일정표, 포트폴리오, 순서도, 데이터 정의서
 ```
 
 ## 동작
