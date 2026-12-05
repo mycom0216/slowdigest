@@ -35,6 +35,7 @@ def to_json(s: Summary) -> str:
     return json.dumps(data, ensure_ascii=False, indent=2)
 
 
+# 정규화 SQL에도 파이프가 들어올 수 있다. 표 전용 이스케이프를 적용해 Markdown 행이 뜻하지 않은 열로 갈라지지 않게 한다.
 def _cell(text: str) -> str:
     return text.replace("|", "\\|").replace("\n", " ")
 

@@ -18,6 +18,7 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("file")
     s.add_argument("--top", type=int, default=10)
     s.add_argument("--format", choices=["md", "json"], default="md")
+    # 느린 한 건의 조사(max)와 전체 DB 비용 조사(total)는 우선순위가 다르다. 같은 파싱 결과를 정렬 목적에 맞게 재사용한다.
     s.add_argument("--sort", choices=SORT_KEYS, default="total")
     s.add_argument("--dialect", choices=["auto", "mysql", "pg"], default="auto")
     args = p.parse_args(argv)
