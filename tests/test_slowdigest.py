@@ -124,6 +124,7 @@ class TestAggregate(unittest.TestCase):
         self.assertEqual(g.max_rows_examined, 99)
         self.assertEqual(g.example, "select * from t where id = 2")
 
+    # 상위 N개 출력은 목록을 읽기 좋게 줄이는 기능이다. 전체 로그에서 계산한 건수는 그대로 유지해야 한다.
     def test_top_limits_groups_but_not_counts(self):
         r = parse(make_samples.make_mysql())
         s = summarize(r, top=2)
