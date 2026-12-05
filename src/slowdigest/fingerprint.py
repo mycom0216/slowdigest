@@ -14,6 +14,7 @@ _VALUES_ROWS = re.compile(r"(values\s*\((?:\?|\s|,)*\))(?:\s*,\s*\((?:\?|\s|,)*\
 _IN_LIST = re.compile(r"\b(in|values)\s*\(\s*\?(?:\s*,\s*\?)*\s*\)")
 
 
+# 실행을 위한 SQL 생성기가 아니라 집계용 휴리스틱이다. 리터럴·매개변수와 목록 길이 차이를 접어 비슷한 쿼리를 함께 찾는다.
 def normalize(sql: str) -> str:
     s = _BLOCK_COMMENT.sub(" ", sql)
     s = _STRING.sub("?", s)
@@ -27,5 +28,6 @@ def normalize(sql: str) -> str:
     return s
 
 
+# 짧은 해시는 보고서 표시와 그룹 식별용이다. 접근 권한 증명이나 로그 익명화 용도로 쓰지 않는다.
 def fingerprint_id(normalized: str) -> str:
     return hashlib.sha1(normalized.encode("utf-8")).hexdigest()[:8]

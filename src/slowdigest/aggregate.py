@@ -34,6 +34,7 @@ class Group:
             self.max_ms = e.duration_ms
         if e.rows_examined is not None:
             self.max_rows_examined = max(self.max_rows_examined or 0, e.rows_examined)
+        # 그룹의 대표 예시는 처음 본 쿼리가 아니라 가장 느린 실행에서 고른다. 원문 일부가 남기 때문에 보고서의 공유 범위에 주의한다.
         if e.duration_ms > self._slowest:
             self._slowest = e.duration_ms
             self.example = e.sql[:EXAMPLE_LIMIT]
@@ -72,6 +73,7 @@ def summarize(result: ParseResult, top: int = 10, sort: str = "total") -> Summar
         "avg": lambda g: g.avg_ms,
     }[sort]
     ordered = sorted(groups.values(), key=lambda g: (-key(g), -g.count, g.id))
+    # 화면에 노출할 그룹만 top으로 자른다. 전체 실행 횟수, 누적 시간과 실제 그룹 수는 순위 제한의 영향을 받지 않는다.
     return Summary(
         dialect=result.dialect,
         entries=len(result.entries),

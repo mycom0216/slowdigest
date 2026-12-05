@@ -46,6 +46,7 @@ def _finish_sql(lines: list[str]) -> str:
     return sql[:-1].rstrip() if sql.endswith(";") else sql
 
 
+# Query_time이 새 레코드의 경계다. MySQL의 초 단위 시간은 이 단계에서 밀리초로 바꿔 PostgreSQL 파서의 결과 단위와 통일한다.
 def parse_mysql(text: str) -> ParseResult:
     entries: list[Entry] = []
     skipped = 0
@@ -116,6 +117,7 @@ def parse_pg(text: str) -> ParseResult:
             flush()
             cur = {"ts": m.group(1), "dur": float(m.group(2)), "sql": [m.group(3)]}
             continue
+        # 시간 접두어를 가진 일반 로그는 SQL 연속 줄이 아니다. 이전 문장을 확정하고 별도 레코드로 건너뛴다.
         if _PG_START.match(line):
             flush()
             skipped += 1
